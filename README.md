@@ -17,7 +17,7 @@
 
 <div align="center"> 
 
-<img width="750" alt="Untitled6_20261220135520" src="https://github.com/user-attachments/assets/583374b8-c743-442a-8ef9-c8282fb84f91" />
+<img width="850" alt="Untitled6_20261220135520" src="https://github.com/user-attachments/assets/583374b8-c743-442a-8ef9-c8282fb84f91" />
 
 
 <div align="center">
