@@ -10,7 +10,6 @@
   
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&letterSpacing=double&pause=1000&color=D5D5D5&width=435&lines=Oh%2C+my+angel!;and+I+will+love+you+.+.+.)](https://git.io/typing-svg)
 
-
 <div align="right"> 
   
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&letterSpacing=double&pause=1000&color=D5D5D5&width=435&lines=Come+back+to+me+.+.+.;'til+eternity!)](https://git.io/typing-svg)
