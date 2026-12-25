@@ -24,7 +24,7 @@
 $\text{\color{#d5d5d5}   　︶︶　　I block freely!　 ಄
   }$ 
 
-$\text{\color{#d5d5d5}　　　　 ▽ .　　 c+h, no need 2 ask　︵　sign ata!　　૮₍´ ꒳`₎ა　　˚
+$\text{\color{#d5d5d5}　　　　 ▽ .　　 c+h, no need 2 ask　︵　pro/darkshipper!　　૮₍´ ꒳`₎ა　　˚
   }$ 
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=jy0fzix46hzo5wzm17s7qm3no&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=655a8b&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=jy0fzix46hzo5wzm17s7qm3no&redirect=true)
